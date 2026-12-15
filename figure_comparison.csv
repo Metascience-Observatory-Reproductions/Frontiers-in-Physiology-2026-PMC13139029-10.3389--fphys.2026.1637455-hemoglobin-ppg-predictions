@@ -1,0 +1,7 @@
+panel,file_values,stored_agree,network_agree,marks_without_file_value_incl_legend,hidden_under_other_marker,tolerance
+"Fig. 4a top (Train Data, output vs target)",48,48,13,1,0,circle of radius 11 px centred on the value (1 px = 0.046 g/dL)
+"Fig. 4a middle (Train Data, error stems)",48,48,1,1,0,disc of radius 4 px (0.026 g/dL)
+"Fig. 4b top (Test Data, output vs target)",20,20,5,1,0,circle of radius 11 px centred on the value (1 px = 0.040 g/dL)
+"Fig. 4b middle (Test Data, error stems)",20,20,2,1,0,disc of radius 4 px (0.025 g/dL)
+Fig. 5a train (blue dots),48,48,5,1,0,disc of radius 4 px (0.047 g/dL)
+Fig. 5a test (red dots),20,17,3,1,3,disc of radius 4 px (0.047 g/dL); 3 more covered by blue dots or the y = x line

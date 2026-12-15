@@ -1,0 +1,4 @@
+numpy
+scipy  # transcribe_mat.py only (reads the .mat file)
+pymupdf  # make_overlays.py
+matplotlib  # make_overlays.py
