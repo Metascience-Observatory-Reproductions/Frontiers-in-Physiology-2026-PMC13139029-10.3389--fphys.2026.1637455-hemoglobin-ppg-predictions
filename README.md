@@ -279,6 +279,7 @@ cover the rest of the reproduction.
 | `compare.csv` | file value, generated value and difference for all 214 elements |
 | `checks.py` | metrics, error vectors, settings and figure counts (no generator) |
 | `make_overlays.py`, `overlays/` | Figures 4 and 5a with the file's values drawn on top |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | per-panel agreement counts |
 | `readme_table.py` | prints the README's comparison table from `compare.csv` |
 | `screen/` | CPU `rngdetect` screen of the columns the findings did not cover |
@@ -292,7 +293,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui --quiet replay.m
-python make_overlays.py   # needs sources/10.3389--fphys.2026.1637455.pdf (PMC Open Access PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
